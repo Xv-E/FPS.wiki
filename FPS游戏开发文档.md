@@ -1,8 +1,8 @@
 系统需求概述
 1、用例图
-![](https://img-blog.csdnimg.cn/2020050510012467.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM5NjU1NTQz,size_16,color_FFFFFF,t_70)
-2、用例的概要描述
 
+
+2、用例的概要描述
 
 | 主要参与者 | 优先级 | 用例名               | 用例概述                                                     |
 | ---------- | ------ | -------------------- | ------------------------------------------------------------ |
